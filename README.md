@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # 👋 Hi, I'm Bikesh Shrestha
 
@@ -50,6 +50,18 @@ I also care about the other side of software — how it looks, how it feels, and
 * 🎨 Into UI/UX and immersive interfaces
 * 🧠 I learn best by building things, not just reading about them
 * 🚀 Usually have something new going, even if it started as a dumb idea
+
+---
+
+# 🚀 Things I'm Building
+
+A few things I'm experimenting with and building:
+
+### 🧩 Peek
+A browser extension project focused on building useful functionality directly into the browser. The extension is the core product, with an optional backend for cloud-based features.
+
+### 🏍️ MotoLane
+A frontend-focused project built with **React, Vite, and Tailwind CSS v4**. A space to experiment with frontend development, component design, and UI.
 
 ---
 
